@@ -1,0 +1,3 @@
+Using FFT basis, the semi-global method proposed in the paper (doi.org/10.1016/j.jcp.2017.04.017.) is applied to the simple harmonic oscillation of the soliton SCF solution of the Gross–Pitaevskii equation under an external light field (classical cosine field). For specific formulas and algorithms, please refer to the paper I attached.
+
+The motivation for writing this program is my interests to study and reproduce the evolutionary algorithm of nonlinear and explicit time-dependent Hamiltonian systems. Considering I don't have much background on Gross–Pitaevskii equation and Bose-Einstein condensate, I only write the evolution part in the program without any code for extracting dynamical quantities and doing anlaysis

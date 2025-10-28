@@ -1,0 +1,16 @@
+128 200 10 10 100 160                      
+10.0 1.0 1e-5 30 1.0,-200.0 
+
+meaning of parameter, (i,j) means the ith row and the jth column
+(1,1) number of the girds
+(1,2) number of time steps of propagation
+(1,3) number of the chebyshev time points of each step
+(1,4) number of expansion terms of s
+(1,5) max number of iteration for all steps, excepting the 1st step
+(1,6) max number of iteration for the 1st step
+(2,1) total time of propagation
+(2,2) g of the gpe equation
+(2,3) tolarence of convergence
+(2,4) length of the real space used for calculation
+(2,5) the max eigenvalue for the chebyshev method
+(2,6) the min eigenvalue for the chebyshev method
